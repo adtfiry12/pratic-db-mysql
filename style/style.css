@@ -1,0 +1,352 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(53, 53, 119);
+    padding: 10px 20px;
+    height: 10vh;
+    width: 100%;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    margin: 20px;
+    font-family: 'Segoe UI';
+    font-weight: bold;
+    padding: 10px 20px;
+    transition: background-color 0.4s, color 0.4s; /* Add transition property */
+}
+
+nav a:hover {
+    color: rgb(50, 47, 47);
+    background-color: rgb(73, 73, 196);
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.index {
+    width: 65%;
+    height: 50vh;
+    margin: 30px auto;
+    background-color: rgb(188, 185, 178);
+    place-items: center;
+    border-radius: 10px;
+    border: 2px solid;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+}
+
+.index h1 {
+    font-size: 2rem;
+    font-family: 'Segoe UI';
+    text-align: center;
+    padding: 25px 20px 20px 20px;
+}
+
+.index h2 {
+    font-size: 1.5rem;
+    font-family: 'Segoe UI';
+    text-align: center;
+    padding-bottom: 90px;
+}
+
+.index a {
+    font-size: 25px;
+    text-decoration: none;
+    color: white;
+    background-color: rgb(53, 53, 119);
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-family: 'Segoe UI';
+    font-weight: bold;
+    transition: background-color 0.4s, color 0.4s; /* Add transition property */
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+}
+
+.index a:hover {
+    color: rgb(50, 47, 47);
+    background-color: rgb(73, 73, 196);
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.insert {
+    width: 65%;
+    margin: 30px auto;
+    background-color: rgb(188, 185, 178);
+    place-items: center;
+    border-radius: 10px;
+    border: 2px solid;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+}
+
+.insert h1 {
+    font-size: 2rem;
+    font-family: 'Segoe UI';
+    text-align: center;
+    padding: 25px 20px 20px 20px;
+}
+
+.insert table {
+    border-collapse: collapse;
+    margin: 20px auto;
+}
+
+    .insert table, .insert th, .insert td {
+        border: 1px solid black;
+        padding: 10px;
+        text-align: left;
+        font-family: 'Segoe UI';
+}
+
+    .insert th {
+        background-color: rgb(53, 53, 119);
+        color: white;
+        font-weight: bold;
+        text-align: center;
+}
+
+    .insert td {
+        background-color: white;
+        color: black;
+}
+
+.insert td a {
+    text-decoration: none;
+    color: black;
+    transition: background-color 0.4s, color 0.4s; /* Add transition property */
+    font-weight: bold;
+    position: relative;
+}
+
+.insert td a::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    transform: scaleX(0);
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: rgb(53, 53, 119);
+    transform-origin: bottom right;
+    transition: transform 0.4s ease-out;
+}
+
+.insert td a:hover {
+    color: rgb(58, 58, 146);
+    border-radius: 5px;
+}
+
+.insert td a:hover::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+.form {
+    width: 65%;
+    height: 85vh;
+    margin: 20px auto;
+    background-color: rgb(188, 185, 178);
+    place-items: center;
+    border-radius: 10px;
+    border: 2px solid;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+}
+
+.form h3 {
+    font-size: 2rem;
+    font-family: 'Segoe UI';
+    text-align: center;
+    padding: 25px 20px 15px 20px;
+}
+
+.form form {
+    margin: 20px auto;
+}
+.form form fieldset {
+    border: none;
+    border-radius: 5px;
+    padding: 20px;
+}
+
+.form form label {
+    font-size: 1.5rem;
+    font-family: 'Segoe UI';
+    font-weight: bold;
+    color: rgb(53, 53, 119);
+}
+
+.form form select[name="rombel"]{
+    margin-left: 8px;
+    margin-bottom: 10px;
+}
+.form form select {
+    width: 100px;
+    height: 40px;
+    text-align: center;
+    font-family: 'Segoe UI';
+    font-weight: bold;
+    border-radius: 5px;
+    color: rgb(50, 47, 47);
+}
+
+.form form select option {
+    font-weight: bold;
+}
+
+
+.form form input[type="text"], .form form input[type="number"], .form form input[type="date"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 1.5rem;    
+    font-family: 'Segoe UI';
+}
+.form form input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 1.5rem;
+    font-family: 'Segoe UI';
+    background-color: rgb(53, 53, 119);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.4s, color 0.4s; /* Add transition property */
+}
+
+.form form input[type="submit"]:hover {
+    background-color: rgb(73, 73, 196);
+    color: rgb(50, 47, 47);
+}
+
+.form form input[type="reset"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 1.5rem;
+    font-family: 'Segoe UI';
+    background-color: rgb(53, 53, 119);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.4s, color 0.4s; /* Add transition property */
+}
+
+.form form input[type="reset"]:hover {
+    background-color: rgb(73, 73, 196);
+    color: rgb(50, 47, 47);
+}
+
+.form form input[type="button"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 1.5rem;
+    font-family: 'Segoe UI';
+    background-color: rgb(53, 53, 119);
+    color: white;
+    border: none
+}
+
+.edit {
+    width: 65%;
+    height: 82vh;
+    margin: 20px auto;
+    background-color: rgb(188, 185, 178);
+    place-items: center;
+    border-radius: 10px;
+    border: 2px solid;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+}
+
+.edit h3 {
+    font-size: 2rem;
+    font-family: 'Segoe UI';
+    text-align: center;
+    padding: 25px 20px 5px 20px;
+}
+
+.edit form {
+    margin: 20px auto;
+    }
+
+    .edit form fieldset {
+        border: none;
+        border-radius: 5px;
+        padding: 20px;
+    }
+
+    .edit form label {
+        font-size: 1.5rem;
+        font-family: 'Segoe UI';
+        font-weight: bold;
+        color: rgb(53, 53, 119);
+    }
+
+    .edit form input[type="text"], .edit form input[type="number"], .edit form input[type="date"] {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        font-size: 1.5rem;    
+        font-family: 'Segoe UI';
+    }
+
+    .edit form input[type="submit"] {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        font-size: 1.5rem;
+        font-family: 'Segoe UI';
+        background-color: rgb(53, 53, 119);
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.4s, color 0.4s;
+    }
+
+    .edit form input[type="submit"]:hover {
+        background-color: rgb(73, 73, 196);
+        color: rgb(50, 47, 47);
+    }
+
+    .edit form input[type="reset"] {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        font-size: 1.5rem;
+        font-family: 'Segoe UI';
+        background-color: rgb(53, 53, 119);
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.4s, color 0.4s;
+    }
+
+    .edit form input[type="reset"]:hover {
+        background-color: rgb(73, 73, 196);
+        color: rgb(50, 47, 47);
+    }
+
+    .edit form input[type="button"] {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        font-size: 1.5rem;
+        font-family: 'Segoe UI';
+        background-color: rgb(53, 53, 119);
+        color: white;
+        border: none;
+    }
+
